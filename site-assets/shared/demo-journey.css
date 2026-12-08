@@ -1,0 +1,23 @@
+/* トップのタブとデモ説明ページで共用する3段の図。 */
+:where(.redesign,.demo-entry) .journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+:where(.redesign,.demo-entry) .journey figure{margin:0;min-width:0}
+:where(.redesign,.demo-entry) .journey-label{display:flex;align-items:center;gap:9px;min-height:47px;color:#245e4c}
+:where(.redesign,.demo-entry) .journey-label b{font-size:12px;font-variant-numeric:tabular-nums;border-bottom:2px solid #b6cd8c;padding-bottom:3px}
+:where(.redesign,.demo-entry) .journey-label :is(h3,h4){font-size:14px;line-height:1.6;margin:0;text-wrap:balance}
+:where(.redesign,.demo-entry) .journey-image{display:block;border:1px solid #d2dfd5;border-radius:8px;overflow:hidden;background:#f7f9f4}
+:where(.redesign,.demo-entry) .journey-image img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:contain;object-position:center top}
+:where(.redesign,.demo-entry) .journey figcaption{font-size:13px;color:#13223c;line-height:1.9;margin-top:13px}
+@media(max-width:860px){:where(.redesign,.demo-entry) .journey{grid-template-columns:1fr;gap:24px}}
+
+/* トップと説明ページの画像拡大。 */
+:where(.redesign,.demo-entry) .journey-image{width:100%;padding:0;position:relative;cursor:zoom-in;color:inherit;font:inherit;text-align:left}
+:where(.redesign,.demo-entry) .zoom-hint{position:absolute;right:5px;bottom:5px;background:#13223ce8;color:white;border-radius:4px;padding:3px 7px;font-size:10px;pointer-events:none}
+:where(.redesign,.demo-entry) .image-dialog{border:0;padding:0;background:transparent;width:min(1200px,calc(100vw - 40px));max-width:none;max-height:calc(100dvh - 40px);overflow:visible;color:#13223c}
+:where(.redesign,.demo-entry) .image-dialog::backdrop{background:#13223cbb}:where(.redesign,.demo-entry) .image-dialog-box{background:white;border-radius:10px;padding:18px;max-height:calc(100dvh - 40px);overflow:auto;position:relative}
+:where(.redesign,.demo-entry) .image-dialog h2{font-size:14px;padding-right:90px;margin-bottom:18px}:where(.redesign,.demo-entry) .image-close{position:sticky;float:right;top:0;margin-top:-42px;border:1px solid #245e4c;background:white;color:#17382f;border-radius:6px;padding:8px 12px;min-height:44px;z-index:1}
+:where(.redesign,.demo-entry) .image-dialog img{width:auto;max-width:100%;height:auto;margin:auto;max-height:calc(100dvh - 155px);object-fit:contain}:where(.redesign,.demo-entry) .image-open{overflow:hidden}
+@media(max-width:860px){ :where(.redesign,.demo-entry) .image-dialog{width:calc(100vw - 24px)}:where(.redesign,.demo-entry) .image-dialog-box{padding:12px}:where(.redesign,.demo-entry) .image-dialog h2{font-size:12px;line-height:1.7;min-height:44px}:where(.redesign,.demo-entry) .image-close{margin-top:-60px}:where(.redesign,.demo-entry) .journey-image .zoom-hint{font-size:10px}}
+html.top-image-open{overflow:hidden}
+:where(.redesign,.demo-entry) .image-dialog .image-dialog-viewport{max-height:calc(100dvh - 190px);overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y pinch-zoom}
+:where(.redesign,.demo-entry) .image-dialog .image-dialog-viewport img{display:block;width:auto;max-width:none;height:auto;max-height:none;object-fit:initial;margin:0}
+:where(.redesign,.demo-entry) .image-dialog-hint{font-size:12px;line-height:1.7;margin:0 0 10px;color:#536272}

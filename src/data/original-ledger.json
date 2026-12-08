@@ -1,0 +1,62 @@
+[
+  {
+    "number": "C-01",
+    "party": "晴れの日清掃",
+    "title": "清掃業務委託契約書",
+    "startDate": "2026-04-01",
+    "endDate": "2027-01-31",
+    "renewal": "あり・1年",
+    "deadline": "2026-11-30",
+    "method": "書面",
+    "owner": "田中 一郎",
+    "note": "事務所の定期清掃"
+  },
+  {
+    "number": "C-02",
+    "party": "白い花事務機",
+    "title": "複合機リース契約書",
+    "startDate": "2026-03-01",
+    "endDate": "2027-02-28",
+    "renewal": "あり・1年",
+    "deadline": "2026-12-28",
+    "method": "メール",
+    "owner": "佐藤 花子",
+    "note": "総務の複合機"
+  },
+  {
+    "number": "C-03",
+    "party": "朝の森倉庫",
+    "title": "倉庫賃貸借契約書",
+    "startDate": "2026-06-01",
+    "endDate": "2026-12-18",
+    "renewal": "なし",
+    "deadline": "",
+    "method": "",
+    "owner": "田中 一郎",
+    "note": "返却日を倉庫担当と調整"
+  },
+  {
+    "number": "C-04",
+    "party": "夕空便",
+    "title": "配送業務委託契約書",
+    "startDate": "2026-04-01",
+    "endDate": "2027-03-31",
+    "renewal": "あり・1年",
+    "deadline": "",
+    "method": "書面",
+    "owner": "鈴木 太郎",
+    "note": "定期便"
+  },
+  {
+    "number": "C-05",
+    "party": "春の窓システム",
+    "title": "在庫ソフト保守契約書",
+    "startDate": "2026-02-16",
+    "endDate": "2027-02-15",
+    "renewal": "あり・1年",
+    "deadline": "2027-01-16",
+    "method": "メール",
+    "owner": "佐藤 花子",
+    "note": "在庫管理ソフト"
+  }
+]

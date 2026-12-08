@@ -1,0 +1,633 @@
+{
+  "metadata": {
+    "model": "GPT-6（Codex）",
+    "modelDetail": "Codexのシステム記述にあるモデル系統。細別名は記録していません。",
+    "recordedOn": "2026-12-07",
+    "method": "Codexが生成したPDF全8通をPyMuPDFで開き、ページ画像と抽出した文字を照合して、値と条文を手で記録しました。PDFの作成と読み取りは同じ作業内で行いました。",
+    "replay": "公開画面では読み取り記録を再生します。",
+    "unreadableFields": [],
+    "missingFields": [
+      "a02.targetNumber",
+      "a03.effectiveFrom"
+    ],
+    "missingNote": "複合機リースの覚書には契約番号の記載がなく、在庫ソフト保守の覚書には適用開始日の記載がありません。",
+    "inputHashes": {
+      "a01.pdf": "c4e42cc77272e506ca536996f62ed5c92617a876a3e379e43105ad2343ff9a42",
+      "a02.pdf": "1da1933b7a8e398a286e1fcdf6495103ec13628e5a0a8e9cf060dd276ae9cb50",
+      "a03.pdf": "08789492f42c36b3f5f97a1cc063433500a673f5318e6630a8f9bfc58fd48ceb",
+      "c01.pdf": "4dcae034543968faef673c0279b6b5934ad7f8c121183e51b061a859fbb01032",
+      "c02.pdf": "14af6fe2d7c62a0d1dbdcd07c2eef114a02427a428dc98bb1850f0cbcfe3b2c4",
+      "c03.pdf": "20d085af7c39aeab0d5c8eff5ae4eb844ebd3ebf32e3a98ee366344dd18baa5f",
+      "c04.pdf": "8942a273296bd4129fa985ae7007984d33e02ad07be47f97a144bf065a78f822",
+      "c05.pdf": "be9a0f285889a57141e5f51750edf5e187c451ab07b40284893dbfe458a1d484"
+    }
+  },
+  "contracts": [
+    {
+      "id": "c01",
+      "title": {
+        "value": "清掃業務委託契約書",
+        "clause": {
+          "documentId": "c01",
+          "page": 1,
+          "section": "表題",
+          "quote": "清掃業務委託契約書"
+        }
+      },
+      "party": {
+        "value": "晴れの日清掃",
+        "clause": {
+          "documentId": "c01",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 晴れの日清掃は、次のとおり合意する。"
+        }
+      },
+      "number": {
+        "value": "C-01",
+        "clause": {
+          "documentId": "c01",
+          "page": 1,
+          "section": "表題欄",
+          "quote": "契約番号 C-01"
+        }
+      },
+      "terms": {
+        "startDate": {
+          "value": "2026-04-01",
+          "clause": {
+            "documentId": "c01",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年4月1日から2027年1月31日までとする。"
+          }
+        },
+        "endDate": {
+          "value": "2027-01-31",
+          "clause": {
+            "documentId": "c01",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年4月1日から2027年1月31日までとする。"
+          }
+        },
+        "renewal": {
+          "value": {
+            "months": 12
+          },
+          "clause": {
+            "documentId": "c01",
+            "page": 1,
+            "section": "第8条",
+            "quote": "満了日の2か月前までに更新しない旨の通知がなければ、同じ条件で1年間更新する。"
+          }
+        },
+        "notice": {
+          "value": {
+            "amount": 2,
+            "unit": "months"
+          },
+          "clause": {
+            "documentId": "c01",
+            "page": 1,
+            "section": "第8条",
+            "quote": "満了日の2か月前までに更新しない旨の通知がなければ、同じ条件で1年間更新する。"
+          }
+        },
+        "method": {
+          "value": "書面",
+          "clause": {
+            "documentId": "c01",
+            "page": 1,
+            "section": "第9条",
+            "quote": "更新しない場合は、相手方に書面を届ける。"
+          }
+        }
+      }
+    },
+    {
+      "id": "c02",
+      "title": {
+        "value": "複合機リース契約書",
+        "clause": {
+          "documentId": "c02",
+          "page": 1,
+          "section": "表題",
+          "quote": "複合機リース契約書"
+        }
+      },
+      "party": {
+        "value": "白い花事務機",
+        "clause": {
+          "documentId": "c02",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 白い花事務機は、次のとおり合意する。"
+        }
+      },
+      "number": {
+        "value": "C-02",
+        "clause": {
+          "documentId": "c02",
+          "page": 1,
+          "section": "表題欄",
+          "quote": "契約番号 C-02"
+        }
+      },
+      "terms": {
+        "startDate": {
+          "value": "2026-03-01",
+          "clause": {
+            "documentId": "c02",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年3月1日から2027年2月28日までとする。"
+          }
+        },
+        "endDate": {
+          "value": "2027-02-28",
+          "clause": {
+            "documentId": "c02",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年3月1日から2027年2月28日までとする。"
+          }
+        },
+        "renewal": {
+          "value": {
+            "months": 12
+          },
+          "clause": {
+            "documentId": "c02",
+            "page": 1,
+            "section": "第8条",
+            "quote": "契約終了日の2か月前までに更新しない旨の通知がなければ、1年間自動更新する。"
+          }
+        },
+        "notice": {
+          "value": {
+            "amount": 2,
+            "unit": "months"
+          },
+          "clause": {
+            "documentId": "c02",
+            "page": 1,
+            "section": "第8条",
+            "quote": "契約終了日の2か月前までに更新しない旨の通知がなければ、1年間自動更新する。"
+          }
+        },
+        "method": {
+          "value": "メール",
+          "clause": {
+            "documentId": "c02",
+            "page": 1,
+            "section": "第9条",
+            "quote": "更新しない旨は、相手方の契約窓口にメールで通知する。"
+          }
+        }
+      }
+    },
+    {
+      "id": "c03",
+      "title": {
+        "value": "倉庫賃貸借契約書",
+        "clause": {
+          "documentId": "c03",
+          "page": 1,
+          "section": "表題",
+          "quote": "倉庫賃貸借契約書"
+        }
+      },
+      "party": {
+        "value": "朝の森倉庫",
+        "clause": {
+          "documentId": "c03",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 朝の森倉庫は、次のとおり合意する。"
+        }
+      },
+      "number": {
+        "value": "C-03",
+        "clause": {
+          "documentId": "c03",
+          "page": 1,
+          "section": "表題欄",
+          "quote": "契約番号 C-03"
+        }
+      },
+      "terms": {
+        "startDate": {
+          "value": "2026-06-01",
+          "clause": {
+            "documentId": "c03",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年6月1日から2026年12月18日までとする。"
+          }
+        },
+        "endDate": {
+          "value": "2026-12-18",
+          "clause": {
+            "documentId": "c03",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年6月1日から2026年12月18日までとする。"
+          }
+        },
+        "renewal": {
+          "value": null,
+          "clause": {
+            "documentId": "c03",
+            "page": 1,
+            "section": "第8条",
+            "quote": "契約は期間の満了で終了し、自動更新しない。継続には別途合意を要する。"
+          }
+        },
+        "notice": {
+          "value": null,
+          "clause": {
+            "documentId": "c03",
+            "page": 1,
+            "section": "第9条",
+            "quote": "期間満了で終了する場合、解約の通知は不要とする。"
+          }
+        },
+        "method": {
+          "value": null,
+          "clause": {
+            "documentId": "c03",
+            "page": 1,
+            "section": "第9条",
+            "quote": "期間満了で終了する場合、解約の通知は不要とする。"
+          }
+        }
+      }
+    },
+    {
+      "id": "c04",
+      "title": {
+        "value": "配送業務委託契約書",
+        "clause": {
+          "documentId": "c04",
+          "page": 1,
+          "section": "表題",
+          "quote": "配送業務委託契約書"
+        }
+      },
+      "party": {
+        "value": "夕空便",
+        "clause": {
+          "documentId": "c04",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 夕空便は、次のとおり合意する。"
+        }
+      },
+      "number": {
+        "value": "C-04",
+        "clause": {
+          "documentId": "c04",
+          "page": 1,
+          "section": "表題欄",
+          "quote": "契約番号 C-04"
+        }
+      },
+      "terms": {
+        "startDate": {
+          "value": "2026-04-01",
+          "clause": {
+            "documentId": "c04",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年4月1日から2027年3月31日までとする。"
+          }
+        },
+        "endDate": {
+          "value": "2027-03-31",
+          "clause": {
+            "documentId": "c04",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年4月1日から2027年3月31日までとする。"
+          }
+        },
+        "renewal": {
+          "value": {
+            "months": 12
+          },
+          "clause": {
+            "documentId": "c04",
+            "page": 1,
+            "section": "第8条",
+            "quote": "満了日の1か月前までに更新しない旨の通知がなければ、同じ条件で1年間更新する。"
+          }
+        },
+        "notice": {
+          "value": {
+            "amount": 1,
+            "unit": "months"
+          },
+          "clause": {
+            "documentId": "c04",
+            "page": 1,
+            "section": "第8条",
+            "quote": "満了日の1か月前までに更新しない旨の通知がなければ、同じ条件で1年間更新する。"
+          }
+        },
+        "method": {
+          "value": "書面",
+          "clause": {
+            "documentId": "c04",
+            "page": 1,
+            "section": "第9条",
+            "quote": "更新しない場合は、相手方の窓口へ書面で通知する。"
+          }
+        }
+      }
+    },
+    {
+      "id": "c05",
+      "title": {
+        "value": "在庫ソフト保守契約書",
+        "clause": {
+          "documentId": "c05",
+          "page": 1,
+          "section": "表題",
+          "quote": "在庫ソフト保守契約書"
+        }
+      },
+      "party": {
+        "value": "春の窓システム",
+        "clause": {
+          "documentId": "c05",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 春の窓システムは、次のとおり合意する。"
+        }
+      },
+      "number": {
+        "value": "C-05",
+        "clause": {
+          "documentId": "c05",
+          "page": 1,
+          "section": "表題欄",
+          "quote": "契約番号 C-05"
+        }
+      },
+      "terms": {
+        "startDate": {
+          "value": "2026-02-16",
+          "clause": {
+            "documentId": "c05",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年2月16日から2027年2月15日までとする。"
+          }
+        },
+        "endDate": {
+          "value": "2027-02-15",
+          "clause": {
+            "documentId": "c05",
+            "page": 1,
+            "section": "第4条",
+            "quote": "契約期間は2026年2月16日から2027年2月15日までとする。"
+          }
+        },
+        "renewal": {
+          "value": {
+            "months": 12
+          },
+          "clause": {
+            "documentId": "c05",
+            "page": 1,
+            "section": "第8条",
+            "quote": "満了日の30日前までに更新しない旨の通知がなければ、同じ条件で1年間更新する。"
+          }
+        },
+        "notice": {
+          "value": {
+            "amount": 30,
+            "unit": "days"
+          },
+          "clause": {
+            "documentId": "c05",
+            "page": 1,
+            "section": "第8条",
+            "quote": "満了日の30日前までに更新しない旨の通知がなければ、同じ条件で1年間更新する。"
+          }
+        },
+        "method": {
+          "value": "メール",
+          "clause": {
+            "documentId": "c05",
+            "page": 1,
+            "section": "第9条",
+            "quote": "更新しない旨は、相手方の保守窓口にメールで通知する。"
+          }
+        }
+      }
+    }
+  ],
+  "amendments": [
+    {
+      "id": "a01",
+      "title": {
+        "value": "清掃業務の契約期間と更新条件に関する覚書",
+        "clause": {
+          "documentId": "a01",
+          "page": 1,
+          "section": "表題",
+          "quote": "清掃業務の契約期間と更新条件に関する覚書"
+        }
+      },
+      "party": {
+        "value": "晴れの日清掃",
+        "clause": {
+          "documentId": "a01",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 晴れの日清掃は、次のとおり合意する。"
+        }
+      },
+      "targetNumber": {
+        "value": "C-01",
+        "clause": {
+          "documentId": "a01",
+          "page": 1,
+          "section": "第1条",
+          "quote": "原契約C-01（清掃業務委託契約書）の契約期間を2026年4月1日から2027年3月31日までとする。"
+        }
+      },
+      "targetTitle": {
+        "value": "清掃業務委託契約書",
+        "clause": {
+          "documentId": "a01",
+          "page": 1,
+          "section": "第1条",
+          "quote": "原契約C-01（清掃業務委託契約書）の契約期間を2026年4月1日から2027年3月31日までとする。"
+        }
+      },
+      "effectiveFrom": {
+        "value": "2026-11-01",
+        "clause": {
+          "documentId": "a01",
+          "page": 1,
+          "section": "第3条",
+          "quote": "この覚書は2026年11月1日から適用する。"
+        }
+      },
+      "changes": {
+        "startDate": {
+          "value": "2026-04-01",
+          "clause": {
+            "documentId": "a01",
+            "page": 1,
+            "section": "第1条",
+            "quote": "原契約C-01（清掃業務委託契約書）の契約期間を2026年4月1日から2027年3月31日までとする。"
+          }
+        },
+        "endDate": {
+          "value": "2027-03-31",
+          "clause": {
+            "documentId": "a01",
+            "page": 1,
+            "section": "第1条",
+            "quote": "原契約C-01（清掃業務委託契約書）の契約期間を2026年4月1日から2027年3月31日までとする。"
+          }
+        },
+        "renewal": {
+          "value": {
+            "months": 6
+          },
+          "clause": {
+            "documentId": "a01",
+            "page": 1,
+            "section": "第2条",
+            "quote": "満了日の3か月前までに更新しない旨の通知がなければ、同じ条件で6か月間更新する。"
+          }
+        },
+        "notice": {
+          "value": {
+            "amount": 3,
+            "unit": "months"
+          },
+          "clause": {
+            "documentId": "a01",
+            "page": 1,
+            "section": "第2条",
+            "quote": "満了日の3か月前までに更新しない旨の通知がなければ、同じ条件で6か月間更新する。"
+          }
+        }
+      }
+    },
+    {
+      "id": "a02",
+      "title": {
+        "value": "複合機リースの予告期間に関する覚書",
+        "clause": {
+          "documentId": "a02",
+          "page": 1,
+          "section": "表題",
+          "quote": "複合機リースの予告期間に関する覚書"
+        }
+      },
+      "party": {
+        "value": "白い花事務機",
+        "clause": {
+          "documentId": "a02",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 白い花事務機は、次のとおり合意する。"
+        }
+      },
+      "targetNumber": null,
+      "targetTitle": {
+        "value": "複合機リース契約書",
+        "clause": {
+          "documentId": "a02",
+          "page": 1,
+          "section": "第1条",
+          "quote": "両社の2026年3月1日付の複合機リース契約書を対象とする。"
+        }
+      },
+      "effectiveFrom": {
+        "value": "2026-12-01",
+        "clause": {
+          "documentId": "a02",
+          "page": 1,
+          "section": "第3条",
+          "quote": "この覚書は2026年12月1日から適用する。"
+        }
+      },
+      "changes": {
+        "notice": {
+          "value": {
+            "amount": 28,
+            "unit": "days"
+          },
+          "clause": {
+            "documentId": "a02",
+            "page": 1,
+            "section": "第2条",
+            "quote": "更新しない旨の通知は契約終了日の28日前までとする。変更するのは予告期間のみとする。"
+          }
+        }
+      }
+    },
+    {
+      "id": "a03",
+      "title": {
+        "value": "在庫ソフト保守の予告期間に関する覚書",
+        "clause": {
+          "documentId": "a03",
+          "page": 1,
+          "section": "表題",
+          "quote": "在庫ソフト保守の予告期間に関する覚書"
+        }
+      },
+      "party": {
+        "value": "春の窓システム",
+        "clause": {
+          "documentId": "a03",
+          "page": 1,
+          "section": "前文",
+          "quote": "甲 みどりの丘食品と乙 春の窓システムは、次のとおり合意する。"
+        }
+      },
+      "targetNumber": {
+        "value": "C-05",
+        "clause": {
+          "documentId": "a03",
+          "page": 1,
+          "section": "第1条",
+          "quote": "原契約C-05（在庫ソフト保守契約書）を対象とする。"
+        }
+      },
+      "targetTitle": {
+        "value": "在庫ソフト保守契約書",
+        "clause": {
+          "documentId": "a03",
+          "page": 1,
+          "section": "第1条",
+          "quote": "原契約C-05（在庫ソフト保守契約書）を対象とする。"
+        }
+      },
+      "effectiveFrom": null,
+      "changes": {
+        "notice": {
+          "value": {
+            "amount": 45,
+            "unit": "days"
+          },
+          "clause": {
+            "documentId": "a03",
+            "page": 1,
+            "section": "第2条",
+            "quote": "更新しない旨の通知は契約満了日の45日前までとする。"
+          }
+        }
+      }
+    }
+  ]
+}
